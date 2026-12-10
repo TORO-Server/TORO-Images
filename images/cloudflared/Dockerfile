@@ -1,5 +1,5 @@
 # Cloudflare Tunnel。公式の実行ファイル (静的リンク) だけを、シェルの無いイメージに載せる
-FROM cloudflare/cloudflared:2026.10.7@sha256:4955524aeaa379e154023d5a027c250f7b35041a2e7e950cf13f144bc9b9c5ba AS upstream
+FROM cloudflare/cloudflared:2026.12.0@sha256:cfe98613e211b393c5dd7dfd7adc4d302a16d87d7601b5f193edf343cc1e0254 AS upstream
 
 FROM golang:1.27-alpine@sha256:d200d2dd76b03a99b52651fd1325aff7dcd35422c35c01bac56571b0507f3deb AS probe
 COPY probe/probe.go /src/probe.go
