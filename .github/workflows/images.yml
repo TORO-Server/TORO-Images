@@ -31,7 +31,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        image: [caddy, cloudflared, headless-shell, lavalink]
+        image: [caddy, cloudflared, headless-shell, lavalink, avahi]
     env:
       NAME: ${{ matrix.image }}
     steps:

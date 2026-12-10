@@ -10,6 +10,7 @@
 | `pd` / `tikv` / `tidb` | `pingcap/*` | distroless | 実行ファイル 1 つだけ。デバッグ情報を落とす |
 | `lavalink` | `lavalink-devs/lavalink:*-alpine` の jar | alpine + jlink で作った Java の実行環境 | 公式のイメージの Java は使わず、`Dockerfile` に書いた eclipse-temurin の Java で動かす |
 | `headless-shell` | `chromedp/headless-shell` | distroless/cc | 動かすのに要るファイルだけ。シェルなし。crime-buster の地図の撮影専用 |
+| `avahi` | Ubuntu の `avahi-daemon` パッケージ | ubuntu | 公式のイメージが無いため、パッケージをそのまま使う。広告する名前などの設定は、使う側がファイルを差し込んで決める |
 
 ## 決まり
 
