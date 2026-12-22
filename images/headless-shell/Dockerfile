@@ -12,7 +12,7 @@ RUN set -eu; \
     done; \
     cp -a --parents etc/fonts usr/share/fonts /out/
 
-FROM golang:1.27-alpine@sha256:d200d2dd76b03a99b52651fd1325aff7dcd35422c35c01bac56571b0507f3deb AS build
+FROM golang:1.27-alpine@sha256:8a75a689dd0c842764e6df05ff6d8a06fd2c2824f3668352f747bef28e6b39fa AS build
 COPY headless-shell/run.go /src/run.go
 COPY probe/probe.go /src/probe.go
 RUN cd /src && CGO_ENABLED=0 go build -trimpath -ldflags='-s -w' -o /chrome-run run.go \
