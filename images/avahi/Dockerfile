@@ -1,5 +1,5 @@
 # LAN の中への名前の広告 (mDNS) に使う avahi-daemon。公式のイメージが無いため、Ubuntu の公式のパッケージをそのまま使う
-FROM ubuntu:24.04@sha256:168a88cc61bdd95c8f871e3903d4e0a525e340c2b28a70dadd6d1503ecc7c391
+FROM ubuntu:26.04@sha256:a8417def3fc37c2d8cf513fe69ef871d415a45a27847779fae461c5047710edd
 LABEL org.opencontainers.image.source=https://github.com/TORO-Server/TORO-Images
 # 0.8-13ubuntu6.3 より古い版には CVE-2024-52616 と CVE-2026-59987 の修正が無い。古い版が入ったら作るのを止める
 RUN apt-get update \
