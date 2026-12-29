@@ -3,7 +3,7 @@
 FROM ghcr.io/lavalink-devs/lavalink:4.3.0-alpine@sha256:4a2ab785c858bd2acdb15a94c77142edc5cf8be620d68ee14cd4440b34dce6bb AS upstream
 
 # 入れるモジュールは Temurin の JRE と同じ (JDK の開発ツールだけを外す)
-FROM eclipse-temurin:25-jdk-alpine@sha256:c7c3d0bdf7f2bbc5a05a6712ed334d198360105634ea9adf76fca94f381b1e3f AS jre
+FROM eclipse-temurin:25-jdk-alpine@sha256:22edbb1021420ae6e248519d1af07577742314d67d4c60fcbb2e285b7e47fa78 AS jre
 RUN set -eu; \
     apk add --no-cache binutils; \
     modules=$(java --list-modules | sed 's/@.*//' \
