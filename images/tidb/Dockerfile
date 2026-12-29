@@ -9,7 +9,7 @@ COPY --from=upstream /tidb-server /tidb-server
 RUN strip --strip-debug /tidb-server
 
 # glibc が要る (cgo)。OpenSSL は使わない
-FROM gcr.io/distroless/base-nossl-debian13:nonroot@sha256:e6b0f82595aa1edde72c8054de7a9dca30f0f8f54820c37a167c0ddfc21c5c67
+FROM gcr.io/distroless/base-nossl-debian13:nonroot@sha256:a6d287ece9070d33e24682f426e24c95f3ee30ca5a5ffc0826d6be87aba0441b
 LABEL org.opencontainers.image.source=https://github.com/TORO-Server/TORO-Images
 # 土台の既定は /home/nonroot (持ち主だけが入れる)。どの uid で動かしてもよいように、作業場所は / にする
 WORKDIR /
